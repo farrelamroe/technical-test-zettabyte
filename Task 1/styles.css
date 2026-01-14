@@ -1,0 +1,206 @@
+/* --- RESET & BASIC STYLES --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f4f4f4;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* --- HERO SECTION --- */
+.hero {
+    background-color: #212b46;
+    color: white;
+    text-align: center;
+    padding-top: 60px;
+    padding-bottom: 180px;
+    position: relative;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    font-weight: 400;
+}
+
+.hero p {
+    max-width: 600px;
+    margin: 0 auto;
+    color: #bdc3c7;
+    font-size: 0.95rem;
+}
+
+/* --- PRICING CONTAINER --- */
+.pricing-wrapper {
+    max-width: 1000px;
+    margin: -120px auto 50px auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* --- CARD STYLES --- */
+.card {
+    background: white;
+    width: 300px;
+    border-radius: 4px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.3s ease, border 0.2s ease;
+    position: relative;
+    border: 2px solid transparent;
+}
+
+/* Requirement: Hovering over the card will zoom the card */
+.card:hover {
+    transform: scale(1.05);
+    z-index: 10;
+}
+
+/* Requirement: Selected State style */
+.card.selected {
+    border-color: #0088cc;
+    box-shadow: 0 0 15px rgba(0, 136, 204, 0.4);
+}
+
+.card-header {
+    background-color: #3e4554;
+    color: white;
+    padding: 15px;
+    text-align: left;
+    position: relative;
+}
+
+.card-header h3 {
+    font-size: 1rem;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+.save-badge {
+    position: absolute;
+    right: 15px;
+    top: 15px;
+    font-size: 0.75rem;
+    font-weight: bold;
+}
+
+.card-body {
+    padding: 30px;
+    text-align: center;
+}
+
+.price {
+    font-size: 3.5rem;
+    color: #333;
+    font-weight: 300;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    margin-bottom: 20px;
+}
+
+.currency {
+    font-size: 1.5rem;
+    margin-top: 10px;
+}
+
+.period {
+    font-size: 0.9rem;
+    color: #999;
+    align-self: flex-end;
+    margin-bottom: 10px;
+    margin-left: 5px;
+}
+
+.features {
+    list-style: none;
+    text-align: left;
+    margin-bottom: 30px;
+    padding-left: 10px;
+}
+
+.features li {
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+    color: #666;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 8px;
+}
+
+.features li:last-child {
+    border-bottom: none;
+}
+
+.features strong {
+    color: #333;
+}
+
+.btn-buy {
+    background-color: #0099e5;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 0.9rem;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn-buy:hover {
+    background-color: #007bb5;
+}
+
+/* --- FAQ SECTION --- */
+.faq-section {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.faq-section h2 {
+    font-size: 1.8rem;
+    font-weight: 300;
+    margin-bottom: 40px;
+    color: #444;
+}
+
+.faq-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    text-align: left;
+}
+
+.faq-item h4 {
+    margin-bottom: 10px;
+    color: #555;
+    font-weight: 500;
+}
+
+.faq-item p {
+    font-size: 0.85rem;
+    color: #888;
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+    .pricing-wrapper {
+        flex-direction: column;
+        align-items: center;
+    }
+    .faq-grid {
+        grid-template-columns: 1fr;
+    }
+}
